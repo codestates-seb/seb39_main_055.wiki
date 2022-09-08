@@ -15,7 +15,7 @@
    <li><a href="https://www.notion.so/DB-04d8264af8ac40049fdc10d262463e18">⛓ ERD</a></li>
  </ul>
 
-<h1>📅 데일리 스크럼</h1>
+<h1>📆 데일리 스크럼</h1>
  <ul>
   <details>
    <summary>🌑 1주차</summary>
