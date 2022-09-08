@@ -9,7 +9,7 @@
 
 <h1>📄 프로젝트</h1>
  <ul>
-   <li><a href="https://docs.google.com/spreadsheets/d/1U68cy7iOCR88-Tz8dJKMsG82S4jrWdZNDlufrWZXOis/edit#gid=0">⚙️ 기능 리스트</a></li>
+   <li><a href="https://congruous-mallow-6ce.notion.site/82739e6c86b94f4f9a92b8e4eac75621?v=2cde9141f87d46148c3f93269cb1cfb4">⚙️ 기능 리스트</a></li>
    <li><a href="기술-스택">💻 기술 스택</a></li>
    <li><a href="https://docs.google.com/spreadsheets/d/1KFGGUyEz0oTWMWdVZERsFSLub0E16ENUgsxyJg4p714/edit#gid=0">🔗 API</a></li>
    <li><a href="https://www.notion.so/DB-04d8264af8ac40049fdc10d262463e18">⛓ ERD</a></li>
