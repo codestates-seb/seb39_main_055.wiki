@@ -12,7 +12,7 @@
    <li><a href="https://docs.google.com/spreadsheets/d/1U68cy7iOCR88-Tz8dJKMsG82S4jrWdZNDlufrWZXOis/edit#gid=0">⚙️ 기능 리스트</a></li>
    <li><a href="기술-스택">💻 기술 스택</a></li>
    <li><a href="https://docs.google.com/spreadsheets/d/1KFGGUyEz0oTWMWdVZERsFSLub0E16ENUgsxyJg4p714/edit#gid=0">🔗 API</a></li>
-   <li><a href="https://www.notion.so/DB-04d8264af8ac40049fdc10d262463e18">⚙️ ERD</a></li>
+   <li><a href="https://www.notion.so/DB-04d8264af8ac40049fdc10d262463e18">⛓ ERD</a></li>
  </ul>
 
 <h1>📅 데일리 스크럼</h1>
