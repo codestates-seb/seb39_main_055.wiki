@@ -40,13 +40,23 @@
 
 </br>
 
-## ⚖️ 팀 규칙
-- [그라운드 룰](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [깃 브랜치 전략](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+## 📚 팀 규칙
+- [📗 그라운드 룰](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [📕 깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📘 깃 브랜치 전략](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 </br>
 
-## 🏃‍♂️ 데일리 스크럼 🏃‍♀️
+
+
+## ⚡️ 팀 문서
+
+- [🚀 기능 리스트](https://congruous-mallow-6ce.notion.site/82739e6c86b94f4f9a92b8e4eac75621?v=2cde9141f87d46148c3f93269cb1cfb4)
+- [🚀 기술 스택](https://github.com/codestates-seb/seb39_main_055/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [🚀 API](https://docs.google.com/spreadsheets/d/1KFGGUyEz0oTWMWdVZERsFSLub0E16ENUgsxyJg4p714/edit#gid=0)
+
+</br>
+
+## 📅 데일리 스크럼
 
 |Week./Days.|🌑 Mon|🌒 Tue|🌓 Wed|🌔 Thu|🌕 Fri|
 |------|---|---|---|---|---|
@@ -56,9 +66,7 @@
 |🌖 Week 4| 🐾 💝|[10.04](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.04.Tue)|[10.05](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.05.Wed)|[10.06](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.06.Thu)|[10.07](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.07.Fri)|
 |🌕 Week 5|[10.11](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.11.Tue)|[10.12](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.12.Wed)|🏃‍♂️|🏃‍♀️|🏃|
 
-</br>
 
-## ⚡️
 <br />
 
 </br>
