@@ -27,7 +27,7 @@
 > 3. 윗펫의 커뮤니티 댕댕이숲에서 정보를 공유하고 친목을 나눠보세요!
 > 
 > 4. 매장을 펫플레이스에 등록해 홍보할 수 있어요!
-</br>
+<br />
 
 ## 🎞 소개영상
 
@@ -42,13 +42,13 @@
 |<img src="https://velog.velcdn.com/images/sangbin2/post/40523b88-00ae-4280-a486-5fdfb9383965/image.png" width=150>|<img src="https://user-images.githubusercontent.com/104320234/188778037-50ae88a3-b1a4-45a6-bb26-e156978e8e6f.jpeg" width=150>|<img src="https://user-images.githubusercontent.com/6335046/188773314-b7b00c99-52bb-4a5b-94b3-0ed6f26bdcfd.png" width=150 >|<img src="https://user-images.githubusercontent.com/95295766/188778526-6a6175c7-ee3a-4f37-a269-3c64c53cf310.png" width=150>|<img src="https://user-images.githubusercontent.com/61177857/188779028-ed413724-de9b-4731-aa15-2aa02ee11bbe.jpg" width=150>|
 |[@Topbin2](https://github.com/Topbin2)|[@so191925](https://github.com/so191925)|[@ksheer506](https://github.com/ksheer506)|[@upqnu](https://github.com/upqnu)|[@soyoung96](https://github.com/soyoung96)|
 
-</br>
+<br />
 
 ## 📚 팀 규칙
-- [📗 그라운드 룰](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [📕 깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [📘 깃 브랜치 전략](https://github.com/codestates-seb/seb39_pre_055/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-</br>
+- [📗 그라운드 룰](https://github.com/codestates-seb/seb39_main_055/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [📕 깃 커밋 컨벤션](https://github.com/codestates-seb/seb39_main_055/wiki/%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📘 깃 브랜치 전략](https://github.com/codestates-seb/seb39_main_055/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+<br />
 
 
 
@@ -58,7 +58,7 @@
 - [🚀 기술 스택](https://github.com/codestates-seb/seb39_main_055/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [🚀 API](https://docs.google.com/spreadsheets/d/1KFGGUyEz0oTWMWdVZERsFSLub0E16ENUgsxyJg4p714/edit#gid=0)
 
-</br>
+<br />
 
 ## 📅 데일리 스크럼
 
