@@ -66,10 +66,10 @@
 |🌑 Week 1| 🚀|[09.13](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.13.Tue)|[09.14](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.14.Wed)|[09.15](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.15.Thu)|[09.16](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.16.Fri)|
 |🌘 Week 2|[09.19](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.19.Mon)|[09.20](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.20.Tue)|[09.21](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.21.Wed)|[09.22](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.22.Thu)|[09.23](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.23.Fri)|
 |🌗 Week 3|[09.26](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.26.Mon)|[09.27](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.27.Tue)|[09.28](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.28.Wed)|[09.29](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.29.Thu)|[09.30](https://github.com/codestates-seb/seb39_main_055/wiki/22.09.30.Fri)|
-|🌖 Week 4| 🐾 💝|[10.04](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.04.Tue)|[10.05](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.05.Wed)|[10.06](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.06.Thu)|[10.07](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.07.Fri)|
-|🌕 Week 5|[10.11](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.11.Tue)|[10.12](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.12.Wed)|🏃‍♂️|🏃‍♀️|🏃|
+/!--|🌖 Week 4| 🐾 💝|[10.04](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.04.Tue)|[10.05](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.05.Wed)|[10.06](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.06.Thu)|[10.07](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.07.Fri)|
+|🌕 Week 5|[10.11](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.11.Tue)|[10.12](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.12.Wed)|🏃‍♂️|🏃‍♀️|🏃|--/
 
-🌖 Week 4 [10.04~10.07 : ](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.04~07.Tue)
+🌖 Week 4 [10.04~10.07](https://github.com/codestates-seb/seb39_main_055/wiki/22.10.04~07.Tue)
 
 <br />
 
