@@ -53,7 +53,7 @@
  </ul>
  <ul>
   <details>
-   <summary>🌔 4주차</summary>
+   <summary>🌔 4~5주차</summary>
    <ul>
     <li><a href="22.10.04~07">22.10.04~13</a></li>
    </ul>
