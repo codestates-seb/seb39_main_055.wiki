@@ -55,16 +55,7 @@
   <details>
    <summary>🌔 4주차</summary>
    <ul>
-    <li><a href="22.10.04~07">22.10.04~07</a></li>
-   </ul>
-  </details>
- </ul>
- <ul>
-  <details>
-   <summary>🌕 5주차</summary>
-   <ul>
-    <li><a href="22.10.11.Tue">22.10.11.Tue</a></li>
-    <li><a href="22.10.12.Wed">22.10.12.Wed</a></li>
+    <li><a href="22.10.04~07">22.10.04~13</a></li>
    </ul>
   </details>
  </ul>
